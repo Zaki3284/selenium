@@ -35,7 +35,7 @@ pass_word = WebDriverWait(driver, 10).until(
 )
 
 user_name.send_keys("testinst2026")
-pass_word.send_keys("moha4408")
+pass_word.send_keys("12345")
 
 login_button = WebDriverWait(driver, 2).until(
     EC.presence_of_element_located((By.CLASS_NAME, '_aswp'))
